@@ -1,2 +1,4 @@
 project_inventory.md
 backups/
+.venv/
+__pycache__/
