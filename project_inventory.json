@@ -1,24 +1,7 @@
 {
-  "generated_at": "2026-10-28T20:05:12.385305+00:00",
-  "total_projects": 105,
+  "generated_at": "2026-11-29T18:30:05.831016+00:00",
+  "total_projects": 106,
   "projects": [
-    {
-      "name": ".git",
-      "description": "",
-      "open_issues": null,
-      "tests": "",
-      "service": null,
-      "service_active": false,
-      "visibility": "N/A",
-      "url": null,
-      "locations": [
-        "/home/pi/WebApps/Tools/.git"
-      ],
-      "size": "34M",
-      "has_git": false,
-      "owner": null,
-      "remote_url": null
-    },
     {
       "name": "02_LONGEVITY",
       "description": "",
@@ -174,7 +157,7 @@
     },
     {
       "name": "Biogenic",
-      "description": "Building carbon storage ledger. Supabase backend (Postgres, auth, storage), static React front end s...",
+      "description": "Building carbon storage ledger. Supabase backend (Postgres, auth), static React front end served by ...",
       "open_issues": 0,
       "tests": "",
       "service": null,
@@ -190,43 +173,9 @@
       "remote_url": "git@github.com-personal:Al4st41r/biogenic.git"
     },
     {
-      "name": "biogenic-ledger-styled",
-      "description": "",
-      "open_issues": null,
-      "tests": "",
-      "service": null,
-      "service_active": false,
-      "visibility": "Unlisted",
-      "url": "https://architools.drawingtable.net/biogenic-ledger-styled/",
-      "locations": [
-        "/var/www/html/biogenic-ledger-styled"
-      ],
-      "size": "124K",
-      "has_git": false,
-      "owner": null,
-      "remote_url": null
-    },
-    {
-      "name": "biogenic-mirror",
-      "description": "",
-      "open_issues": null,
-      "tests": "",
-      "service": null,
-      "service_active": false,
-      "visibility": "Unlisted",
-      "url": "https://architools.drawingtable.net/biogenic-mirror/",
-      "locations": [
-        "/var/www/html/biogenic-mirror"
-      ],
-      "size": "17M",
-      "has_git": false,
-      "owner": null,
-      "remote_url": null
-    },
-    {
       "name": "BioGenicWorld",
       "description": "",
-      "open_issues": null,
+      "open_issues": 0,
       "tests": "",
       "service": "biogenic-notes.service",
       "service_active": true,
@@ -237,26 +186,8 @@
       ],
       "size": "66M",
       "has_git": true,
-      "owner": null,
-      "remote_url": null
-    },
-    {
-      "name": "BioGenicWorld",
-      "description": "Experimental static frontend prototype exploring user experience and interface models for tracking, ...",
-      "open_issues": null,
-      "tests": "",
-      "service": null,
-      "service_active": false,
-      "visibility": "Unlisted",
-      "url": "https://architools.drawingtable.net/BioGenicWorld/",
-      "locations": [
-        "/var/www/html/BioGenicWorld",
-        "/var/www/html/biogenic"
-      ],
-      "size": "776K",
-      "has_git": false,
-      "owner": null,
-      "remote_url": null
+      "owner": "Personal",
+      "remote_url": "git@github.com-personal:Al4st41r/biogenic-world.git"
     },
     {
       "name": "btc",
@@ -619,7 +550,7 @@
     {
       "name": "IFC-Junctions",
       "description": "Reads an IFC file in the browser and lists junctions between elements as **Element type / Element ty...",
-      "open_issues": null,
+      "open_issues": 0,
       "tests": "`vitest run`",
       "service": null,
       "service_active": false,
@@ -771,11 +702,11 @@
     },
     {
       "name": "insights",
-      "description": "",
+      "description": "Hosts the Claude Code `/insights` usage report at https://architools.drawingtable.net/insights/.",
       "open_issues": null,
       "tests": "",
       "service": "insights.service",
-      "service_active": true,
+      "service_active": false,
       "visibility": "Service",
       "url": null,
       "locations": [
@@ -856,9 +787,26 @@
       "remote_url": null
     },
     {
+      "name": "linkedin-helper",
+      "description": "A local harvester and a `/linkedin-post` skill that help draft LinkedIn posts about work at Waugh Th...",
+      "open_issues": 0,
+      "tests": "",
+      "service": null,
+      "service_active": false,
+      "visibility": "N/A",
+      "url": null,
+      "locations": [
+        "/home/pi/WebApps/linkedin-helper"
+      ],
+      "size": "N/A",
+      "has_git": true,
+      "owner": "Personal",
+      "remote_url": "git@github.com-personal:Al4st41r/linkedin-helper.git"
+    },
+    {
       "name": "LocationValidator",
       "description": "'m'",
-      "open_issues": null,
+      "open_issues": 3,
       "tests": "",
       "service": null,
       "service_active": false,
@@ -996,6 +944,23 @@
       "remote_url": null
     },
     {
+      "name": "Notes",
+      "description": "A single-user Markdown notes app. The backend is a standard-library Python server with no runtime de...",
+      "open_issues": 0,
+      "tests": "",
+      "service": "notes.service",
+      "service_active": true,
+      "visibility": "N/A",
+      "url": null,
+      "locations": [
+        "/home/pi/WebApps/Notes"
+      ],
+      "size": "N/A",
+      "has_git": true,
+      "owner": "Personal",
+      "remote_url": "git@github.com-personal:Al4st41r/Notes.git"
+    },
+    {
       "name": "oebf",
       "description": "",
       "open_issues": null,
@@ -1015,7 +980,7 @@
     {
       "name": "OpenEditableBimFormat",
       "description": "An open, plain-text BIM bundle format designed for direct editing by LLMs and agentic coding tools.",
-      "open_issues": 8,
+      "open_issues": 23,
       "tests": "Dir: `spec/`",
       "service": null,
       "service_active": false,
@@ -1098,6 +1063,23 @@
       "remote_url": null
     },
     {
+      "name": "pi-backup",
+      "description": "`pi-backup` is a `uv`-managed Python command-line tool that generates `./output/pi-YYYYMMDD.json` (a...",
+      "open_issues": null,
+      "tests": "",
+      "service": null,
+      "service_active": false,
+      "visibility": "N/A",
+      "url": null,
+      "locations": [
+        "/home/pi/WebApps/Tools/pi-backup"
+      ],
+      "size": "N/A",
+      "has_git": false,
+      "owner": null,
+      "remote_url": null
+    },
+    {
       "name": "plans",
       "description": "",
       "open_issues": null,
@@ -1113,6 +1095,23 @@
       "has_git": false,
       "owner": null,
       "remote_url": null
+    },
+    {
+      "name": "PolicyAdvisor",
+      "description": "Retrieval-grounded answers about UK planning, building safety and environmental policy, drawn only f...",
+      "open_issues": 0,
+      "tests": "",
+      "service": "policyadvisor.service",
+      "service_active": true,
+      "visibility": "N/A",
+      "url": null,
+      "locations": [
+        "/home/pi/WebApps/PolicyAdvisor"
+      ],
+      "size": "N/A",
+      "has_git": true,
+      "owner": "WTA (Work)",
+      "remote_url": "git@github.com-wta:alastairWTA/PolicyAdvisor.git"
     },
     {
       "name": "pricetracker",
@@ -1270,9 +1269,26 @@
       "remote_url": null
     },
     {
+      "name": "site-layer-snapshot",
+      "description": "Captures a web page as a layered, editable SVG. Text stays as text, images become separate",
+      "open_issues": null,
+      "tests": "",
+      "service": null,
+      "service_active": false,
+      "visibility": "N/A",
+      "url": null,
+      "locations": [
+        "/home/pi/WebApps/Tools/site-layer-snapshot"
+      ],
+      "size": "N/A",
+      "has_git": false,
+      "owner": null,
+      "remote_url": null
+    },
+    {
       "name": "SiteContext",
       "description": "To install dependencies:",
-      "open_issues": null,
+      "open_issues": 3,
       "tests": "",
       "service": null,
       "service_active": false,
@@ -1441,8 +1457,25 @@
       "remote_url": null
     },
     {
-      "name": "UWW",
+      "name": "UKPolicyReview",
       "description": "",
+      "open_issues": 0,
+      "tests": "",
+      "service": null,
+      "service_active": false,
+      "visibility": "N/A",
+      "url": null,
+      "locations": [
+        "/home/pi/WebApps/UKPolicyReview"
+      ],
+      "size": "N/A",
+      "has_git": true,
+      "owner": "WTA (Work)",
+      "remote_url": "git@github.com-wta:alastairWTA/UKPolicyReview.git"
+    },
+    {
+      "name": "UWW",
+      "description": "Working material for the UWW project. The published public site is held separately and is not part o...",
       "open_issues": null,
       "tests": "",
       "service": null,
@@ -1453,9 +1486,9 @@
         "/home/pi/WebApps/UWW"
       ],
       "size": "12M",
-      "has_git": false,
-      "owner": null,
-      "remote_url": null
+      "has_git": true,
+      "owner": "WTA (Work)",
+      "remote_url": "git@github.com-wta:alastairWTA/UWW.git"
     },
     {
       "name": "UWW",
@@ -1492,6 +1525,23 @@
       "remote_url": "git@github.com-wta:alastairWTA/UWW-IFC.git"
     },
     {
+      "name": "UWW-motion",
+      "description": "Served at https://architools.drawingtable.net/UWW-motion/ (symlink `/var/www/html/UWW-motion` to thi...",
+      "open_issues": null,
+      "tests": "",
+      "service": null,
+      "service_active": false,
+      "visibility": "N/A",
+      "url": "https://architools.drawingtable.net/UWW-motion/",
+      "locations": [
+        "/var/www/html/UWW-motion"
+      ],
+      "size": "N/A",
+      "has_git": false,
+      "owner": null,
+      "remote_url": null
+    },
+    {
       "name": "UWW-Tools",
       "description": "",
       "open_issues": null,
@@ -1504,9 +1554,9 @@
         "/var/www/html/UWW-Tools"
       ],
       "size": "277M",
-      "has_git": false,
-      "owner": null,
-      "remote_url": null
+      "has_git": true,
+      "owner": "WTA (Work)",
+      "remote_url": "git@github.com-wta:alastairWTA/UWW-Tools.git"
     },
     {
       "name": "viewer1",
@@ -1630,7 +1680,7 @@
     {
       "name": "Wiki",
       "description": "",
-      "open_issues": null,
+      "open_issues": 0,
       "tests": "",
       "service": "elevation-planner-dxf.service",
       "service_active": true,
@@ -1696,26 +1746,9 @@
       "remote_url": null
     },
     {
-      "name": "wta-node-studio",
-      "description": "<div align=\"center\">",
-      "open_issues": null,
-      "tests": "",
-      "service": "wta-node-studio.service",
-      "service_active": true,
-      "visibility": "Service",
-      "url": null,
-      "locations": [
-        "/home/pi/WebApps/wta-node-studio"
-      ],
-      "size": "142M",
-      "has_git": false,
-      "owner": null,
-      "remote_url": null
-    },
-    {
       "name": "WTA_Detail",
       "description": "<div align=\"center\">",
-      "open_issues": null,
+      "open_issues": 0,
       "tests": "",
       "service": null,
       "service_active": false,
@@ -1776,23 +1809,6 @@
         "/home/pi/WebApps/xwiki"
       ],
       "size": "2.9G",
-      "has_git": false,
-      "owner": null,
-      "remote_url": null
-    },
-    {
-      "name": "xwiki",
-      "description": "",
-      "open_issues": null,
-      "tests": "",
-      "service": null,
-      "service_active": false,
-      "visibility": "Unlisted",
-      "url": "https://architools.drawingtable.net/xwiki/",
-      "locations": [
-        "/var/www/html/xwiki"
-      ],
-      "size": "1020K",
       "has_git": false,
       "owner": null,
       "remote_url": null
