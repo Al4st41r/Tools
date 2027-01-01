@@ -92,7 +92,7 @@ Restore all paths listed under `secret_paths` in `pi-date.json` from secure offl
 3. **Nginx HTTP Basic Auth Files**:
    - Restore or recreate `/etc/nginx/.htpasswd-biogenic-notes`, `/etc/nginx/.htpasswd-insights`, and `/etc/nginx/.htpasswd-uwwtools`.
 4. **CLI and Agent Credentials**:
-   - Re-authenticate GitHub CLI (`gh auth login`), Claude Code (`claude auth`), and restore `/home/pi/.supabase/access-token`, `/home/pi/.cli-m365-*.json`, and `/home/pi/duckdns/duck.sh`.
+   - Re-authenticate GitHub CLI (`gh auth login`), Claude Code (`claude auth`), and restore `/home/pi/.supabase/access-token`, `/home/pi/.cli-m365-*.json`, and `/home/pi/dns-update/` (`freedns.sh` and `addresses.conf`).
 
 ### 3. Restore Non-Secret Dotfiles
 
@@ -152,7 +152,7 @@ ln -sfn /var/www/html ~/WebApps/html
 1. Restore `/etc/nginx/sites-available/architools.conf`, `/etc/nginx/snippets/biogenic-gate.conf`, and symlink `/etc/nginx/sites-enabled/architools.conf`.
 2. Restore `/etc/letsencrypt` or obtain fresh certificates via Certbot:
    ```bash
-   sudo certbot --nginx -d architools.duckdns.org -d architools.mooo.com -d architools.drawingtable.net
+   sudo certbot --nginx --cert-name architools.drawingtable.net -d architools.drawingtable.net -d architools.mooo.com
    ```
 3. Verify and reload nginx:
    ```bash

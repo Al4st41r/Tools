@@ -44,7 +44,8 @@ SECRET_FILENAME_PATTERNS = (
     re.compile(r"^hosts\.yml$", re.IGNORECASE),
     re.compile(r"access[-_]?token", re.IGNORECASE),
     re.compile(r"^\.cli-m365", re.IGNORECASE),
-    re.compile(r"^duck\.sh$", re.IGNORECASE),
+    re.compile(r"^duck\.sh$", re.IGNORECASE),  # old DNS updater; copies remain in backups
+    re.compile(r"^addresses\.conf$", re.IGNORECASE),  # FreeDNS update addresses (~/dns-update)
 )
 
 SECRET_CONTENT_PATTERNS = (
@@ -1086,8 +1087,8 @@ def collect_secret_paths(
                 htpasswd_paths.add(Path(p_str))
 
     tls_paths: set[Path] = {
-        Path("/etc/letsencrypt/live/architools.duckdns.org/fullchain.pem"),
-        Path("/etc/letsencrypt/live/architools.duckdns.org/privkey.pem"),
+        Path("/etc/letsencrypt/live/architools.drawingtable.net/fullchain.pem"),
+        Path("/etc/letsencrypt/live/architools.drawingtable.net/privkey.pem"),
         Path("/etc/letsencrypt/ssl-dhparams.pem"),
     }
     if nginx_data:
@@ -1101,7 +1102,8 @@ def collect_secret_paths(
         HOME_DIR / ".cli-m365-all-connections.json",
         HOME_DIR / ".cli-m365-connection.json",
         HOME_DIR / ".cli-m365-msal.json",
-        HOME_DIR / "duckdns/duck.sh",
+        HOME_DIR / "dns-update/freedns.sh",
+        HOME_DIR / "dns-update/addresses.conf",
     ]
 
     # Discover .env / .env.local files under roots
@@ -1229,7 +1231,7 @@ def build_restore_notes() -> dict[str, Any]:
                 "notes": [
                     "Restore SSH keys (~/.ssh/id_ed25519_personal and ~/.ssh/id_ed25519_wta) and ~/.ssh/config so multi-account Git remotes (github.com-personal and github.com-wta) authenticate automatically.",
                     "Restore ~/.gnupg and ~/.password-store (used by pass-secret-service and gmail-cleaner).",
-                    "Re-authenticate CLI tools: `gh auth login`, `claude auth`, and restore ~/.supabase/access-token and ~/duckdns/duck.sh.",
+                    "Re-authenticate CLI tools: `gh auth login`, `claude auth`, and restore ~/.supabase/access-token and ~/dns-update/ (freedns.sh and addresses.conf).",
                     "Recreate nginx basic-auth files listed under secret_paths.nginx_htpasswd_files using `sudo htpasswd -c /etc/nginx/.htpasswd-<name> <user>`.",
                 ],
             },
@@ -1288,7 +1290,7 @@ def build_restore_notes() -> dict[str, Any]:
                 "title": "Restore Nginx Configuration and TLS Certificates",
                 "commands": [
                     "sudo ln -sf /etc/nginx/sites-available/architools.conf /etc/nginx/sites-enabled/architools.conf",
-                    "sudo certbot --nginx -d architools.duckdns.org -d architools.mooo.com -d architools.drawingtable.net",
+                    "sudo certbot --nginx --cert-name architools.drawingtable.net -d architools.drawingtable.net -d architools.mooo.com",
                     "sudo nginx -t && sudo nginx -s reload",
                 ],
                 "notes": [
